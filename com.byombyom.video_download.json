@@ -1,0 +1,7 @@
+{
+  "name": "com.byombyom.video_download",
+  "description": "Video download helper",
+  "path": "VideoDownload.exe",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://ofojfejgibbogjondbdfmlelpphekboj/"]
+}

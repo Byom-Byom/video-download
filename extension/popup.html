@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>영상 다운로드</title>
+<link rel="stylesheet" href="popup.css">
+<header>
+  <select id="format" aria-label="화질">
+    <option value="best">원본 화질</option>
+    <option value="1080">1080p</option>
+    <option value="720">720p</option>
+    <option value="480">480p</option>
+    <option value="360">360p</option>
+    <option value="audio">소리만</option>
+  </select>
+  <button id="update" hidden>업데이트</button>
+  <button id="refresh">새로고침</button>
+</header>
+<ul id="jobs" aria-live="polite"></ul>
+<ul id="videos"></ul>
+<p id="hint">영상을 찾는 중입니다.</p>
+<section id="history" hidden>
+  <div><h2>받은 파일</h2><button id="clear">기록 지우기</button></div>
+  <ul id="done"></ul>
+</section>
+<footer>
+  <span>저장 폴더: <b id="folder"></b></span>
+  <button id="choose">바꾸기</button>
+  <button id="open">열기</button>
+</footer>
+<script src="popup.js"></script>
+</html>

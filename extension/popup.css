@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light dark;
+  --line: light-dark(#e3e5e8, #3a3d42);
+  --fill: light-dark(#eceef1, #2a2d31);
+  --soft: light-dark(#666b73, #a0a5ad);
+  --accent: light-dark(#2f6fed, #7aa5ff);
+  --good: light-dark(#1f8a4c, #6fd39a);
+  --bad: light-dark(#c5352b, #ff8a80);
+}
+body {
+  width: 440px;
+  margin: 0;
+  padding: 12px;
+  box-sizing: border-box;
+  font: 13px/1.45 'Malgun Gothic', sans-serif;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+header, footer, #history > div { display: flex; align-items: center; gap: 8px; }
+header { margin-bottom: 4px; }
+footer { margin-top: 10px; }
+select, footer span { flex: 1; min-width: 0; }
+footer span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--soft); }
+footer b { font-weight: 600; color: CanvasText; }
+select, button { font: inherit; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; background: Canvas; color: CanvasText; cursor: pointer; }
+button { flex: none; }
+button:hover { border-color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+li > div { flex: 1; min-width: 0; }
+.thumb { position: relative; flex: none; width: 96px; height: 54px; border-radius: 6px; overflow: hidden; background: var(--fill); }
+.thumb > * { display: block; width: 100%; height: 100%; object-fit: cover; }
+.thumb::after { position: absolute; top: 3px; right: 3px; padding: 0 4px; border-radius: 4px; background: rgb(0 0 0 / .8); color: #fff; font-size: 11px; font-weight: 600; content: attr(data-time); }
+.thumb[data-time=""]::after { content: none; }
+.name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.name[contenteditable] { cursor: text; }
+.name[contenteditable]::before { content: '✎ '; color: var(--soft); }
+/* 높이가 바뀌면 고치다가 누른 「받기」가 밀려나 클릭이 사라진다 */
+.name[contenteditable]:focus { display: block; max-height: 2.9em; overflow-y: auto; outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
+.note, #hint { font-size: 12px; overflow-wrap: anywhere; }
+.note { color: var(--soft); }
+#history { margin-top: 14px; padding-top: 10px; border-top: 2px solid var(--line); }
+h2 { flex: 1; margin: 0; font-size: 13px; }
+#update { min-width: 106px; border-color: var(--good); color: var(--good); }
+/* 「스크립트」가 「취소」로 바뀔 때 폭이 같게 */
+#videos button:not(:last-child) { min-width: 76px; }
+.asking .note { color: var(--accent); }
+.asking button:last-child { border-color: var(--accent); color: var(--accent); }
+.bad { color: var(--bad); }
+#hint { margin: 8px 0; }
+#hint:empty { display: none; }
+progress { width: 100%; height: 6px; accent-color: var(--accent); }

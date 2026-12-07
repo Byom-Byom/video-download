@@ -1,0 +1,12 @@
+# 적은 파일만 올린다
+*
+!.gitignore
+!.gitattributes
+!README.md
+!LICENSE
+!VideoDownload.cs
+!VideoDownload.exe
+!build.bat
+!com.byombyom.video_download.json
+!extension/
+!extension/*

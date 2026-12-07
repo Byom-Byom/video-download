@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "영상 다운로드",
+  "version": "1.14",
+  "description": "현재 페이지의 영상을 다운로드합니다.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAumu1xavdS2l+KSiKnMM9AuR4vh43MoKe4wLuEXWPu4g5HYWX1TSz8osmDT/J+Lpejz1UQoHD8TUjGaqrzB8rOG3L0GkPS/8joJpKc0yT+FZ/8KHtjnp7iA9XF37O2hB7unOkcMsaiXQO5wwAQvyIcWg5Ozh4rrDAlZyQ/tePTAN+kDONK8KKff1Bav7b6Cg6g25iB2jnJxOJFr/trcRuzzv3mjrLBCuREON3h9hSHcXia6ooUwfzwp+MAQdMu/qbRUMhsLSeEOAaBKvPK+5C6qF5xpvJeSPO2krgvozJpPjU+w4sjKUAL+tOoDqFWUvf0IEteKdgMhDPw/fdR5BaZQIDAQAB",
+  "icons": { "32": "icon32.png", "128": "icon128.png" },
+  "action": { "default_popup": "popup.html", "default_icon": "icon32.png" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["nativeMessaging", "scripting", "cookies", "storage", "contextMenus"],
+  "host_permissions": ["http://*/*", "https://*/*"]
+}
